@@ -720,3 +720,33 @@ table.compare { border-collapse: collapse; width: 100%; font-size: 14px; min-wid
   .fig-row { grid-template-columns: 1fr; gap: 20px; }
   .fig-side { width: 180px; margin: 0 auto; }
 }
+
+/* Arthrosamid: ventajas, barras de resultados y par de ilustraciones */
+.page-hero .btn-row { margin-top: 24px; }
+.benefits { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin: 20px 0 8px; }
+.benefit { background: #fff; border-radius: var(--r-card); box-shadow: var(--shadow); padding: 22px 22px 20px; }
+.benefit svg { width: 34px; height: 34px; color: var(--teal); display: block; margin-bottom: 10px; }
+.benefit h3 { font-size: 17px; margin: 0 0 4px; }
+.benefit p { margin: 0; font-size: 15px; color: var(--muted); max-width: none; }
+.bars { margin: 16px 0 8px; max-width: 640px; }
+.bars .row { display: grid; grid-template-columns: 118px 1fr; gap: 12px; align-items: center; margin: 9px 0; font-size: 14.5px; }
+.bars .lab { color: var(--head); font-weight: 700; }
+.bars .track { position: relative; display: flex; background: var(--bg-soft); border-radius: 999px; height: 28px; overflow: hidden; }
+.bars .fill { display: flex; align-items: center; justify-content: flex-end; padding-right: 11px; background: var(--teal); color: #fff; font-weight: 700; font-size: 13px; border-radius: 999px; }
+.bars .seg { display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 12.5px; }
+.bars .seg.a { background: var(--teal); }
+.bars .seg.b { background: #8FA9B1; }
+.bars .seg.c { background: #C9D3D6; color: var(--head); }
+.bars .mark { position: absolute; top: 0; bottom: 0; border-left: 2px dashed var(--head); }
+.bars-key { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); margin: 6px 0 0; }
+.bars-key i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.fig-note { font-size: 12.5px; line-height: 1.5; color: var(--muted); margin-top: 8px; }
+.fig-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 18px 0 4px; max-width: 700px; }
+.fig-pair figure { margin: 0; }
+.fig-pair img { width: 100%; height: auto; display: block; border-radius: var(--r-card); box-shadow: var(--shadow); }
+.fig-pair figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; text-align: center; }
+@media (max-width: 620px) {
+  .benefits { grid-template-columns: 1fr; }
+  .bars .row { grid-template-columns: 86px 1fr; gap: 10px; font-size: 13.5px; }
+  .fig-pair { grid-template-columns: 1fr; }
+}
