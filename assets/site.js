@@ -141,7 +141,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
     else if (h.indexOf("search.google.com/local/writereview") !== -1) track("Opiniones", { page: location.pathname, sitio: "Google" });
     else if (h.indexOf("maps.google.com/maps?cid=") !== -1 && !a.classList.contains("map-load")) track("ComoLlegar", { page: location.pathname });
-    else if (h.indexOf("app.drjoelgambin.com") !== -1) track("AreaPacientes", { page: location.pathname });
+    else if (a.classList.contains("nav-app")) track("ConsultaOnline", { page: location.pathname, via: "menu" });
     else if (a.hasAttribute("hreflang") && a.closest(".lang-menu")) track("Idioma", { to: a.getAttribute("hreflang"), from: document.documentElement.lang });
   });
   var widgetTracked = false;
