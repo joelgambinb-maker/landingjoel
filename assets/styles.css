@@ -762,11 +762,7 @@ table.compare { border-collapse: collapse; width: 100%; font-size: 14px; min-wid
 .oc-price small { display: block; font-size: 11.5px; font-weight: 800; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 3px; }
 .oc-alert { border-left: 4px solid var(--teal); background: var(--bg-soft); border-radius: 0 14px 14px 0; padding: 16px 20px; margin: 22px 0 6px; max-width: 700px; }
 .oc-alert p { margin: 0; font-size: 15px; }
-.oc-plans { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-.oc-plans .graft-card { padding: 20px 18px 18px; }
-.oc-plans .graft-card h3 { margin-top: 0; font-size: 16.5px; min-height: 2.6em; }
+.oc-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.oc-plans .graft-card h3 { margin-top: 0; }
 .article .oc-plans + .fig-note { margin-bottom: 18px; }
-@media (max-width: 760px) {
-  .oc-plans { grid-template-columns: 1fr; }
-  .oc-plans .graft-card h3 { min-height: 0; }
-}
+@media (max-width: 620px) { .oc-plans { grid-template-columns: 1fr; } }
