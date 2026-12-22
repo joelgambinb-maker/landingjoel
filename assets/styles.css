@@ -793,8 +793,6 @@ table.compare { border-collapse: collapse; width: 100%; font-size: 14px; min-wid
 .oc-which p { margin: 0 0 20px; font-size: 16px; }
 .oc-which p a { font-weight: 700; white-space: nowrap; }
 .oc-which .btn { margin-top: auto; }
-.oc-alert { border-left: 4px solid var(--teal); background: var(--bg-soft); border-radius: 0 14px 14px 0; padding: 16px 20px; margin: 36px 0 0; }
-.oc-alert p { margin: 0; font-size: 15.5px; }
 .oc-faqh { margin-top: 56px; }
 @media (max-width: 760px) {
   .oc-shots { grid-template-columns: 1fr; gap: 40px; }
