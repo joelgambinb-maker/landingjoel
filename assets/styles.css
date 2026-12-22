@@ -86,9 +86,9 @@ li { margin: 6px 0; }
 .nav a:hover { color: var(--teal); }
 .nav .lang { font-size: 12.5px; font-weight: 800; color: var(--head); border: 1.5px solid var(--line); border-radius: 999px; padding: 5px 13px; }
 .nav .lang:hover { color: var(--teal); border-color: var(--sky); }
-.nav .nav-app { display: inline-flex; align-items: center; gap: 7px; font-size: 13.5px; font-weight: 800; color: var(--head); border: 1.5px solid var(--line); border-radius: 999px; padding: 7px 14px; white-space: nowrap; }
+.nav .nav-app { display: inline-flex; align-items: center; gap: 7px; font-size: 13.5px; font-weight: 800; color: #fff; background: var(--btn); border: 1.5px solid var(--btn); border-radius: 999px; padding: 8px 15px; white-space: nowrap; }
 .nav .nav-app svg { width: 15px; height: 15px; display: block; }
-.nav .nav-app:hover { color: var(--teal); border-color: var(--sky); }
+.nav .nav-app:hover { color: #fff; opacity: 0.88; }
 .nav-toggle { display: none; background: none; border: 1.5px solid var(--line); border-radius: 999px; padding: 8px 16px; font-size: 14px; font-weight: 700; cursor: pointer; color: var(--head); font-family: inherit; }
 @media (max-width: 1040px) {
   .site-header .bar { padding-left: 20px; padding-right: 20px; }
@@ -111,7 +111,7 @@ li { margin: 6px 0; }
   .nav a { padding: 12px 2px; border-bottom: 1px solid var(--line); }
   .nav a:last-child { border-bottom: none; }
   .nav .lang { text-align: center; margin-top: 10px; }
-  .nav .nav-app { justify-content: center; margin-top: 12px; padding: 11px 14px; border-bottom: 1.5px solid var(--line); }
+  .nav .nav-app { justify-content: center; margin-top: 12px; padding: 13px 14px; border-bottom: 1.5px solid var(--btn); }
 }
 
 /* ---------- Botones (píldoras negras, como la referencia) ---------- */
@@ -454,20 +454,34 @@ a.card:hover h3, a.card:hover .more { color: var(--teal); }
   box-shadow: 0 -8px 24px rgba(43, 72, 81, 0.10);
 }
 .mobile-cta a {
-  flex: 1;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.15;
   text-align: center;
   text-decoration: none;
   font-weight: 800;
   font-size: 13.5px;
-  padding: 12px 6px;
+  padding: 5px 8px;
   border-radius: 999px;
 }
+.mobile-cta .ico { flex: 0 0 46px; padding: 0; }
+.mobile-cta .ico svg { width: 23px; height: 23px; }
+.mobile-cta .online { border: 1.5px solid var(--head); color: var(--head); }
 .mobile-cta .call { border: 1.5px solid var(--head); color: var(--head); }
 .mobile-cta .wa { background: var(--wa); color: #fff; }
 .mobile-cta .book { background: var(--btn); color: #fff; }
 @media (max-width: 760px) {
   .mobile-cta { display: flex; }
   body { padding-bottom: 68px; }
+}
+@media (max-width: 359px) {
+  .mobile-cta { gap: 5px; padding-left: 6px; padding-right: 6px; }
+  .mobile-cta a { font-size: 11.5px; padding: 5px; }
+  .mobile-cta .ico { flex-basis: 42px; }
 }
 
 /* ---------- Fotos ---------- */
@@ -777,6 +791,7 @@ table.compare { border-collapse: collapse; width: 100%; font-size: 14px; min-wid
 .oc-which > div { border-top: 3px solid var(--head); padding-top: 18px; display: flex; flex-direction: column; align-items: flex-start; }
 .oc-which h3 { font-size: 20px; margin: 0 0 6px; }
 .oc-which p { margin: 0 0 20px; font-size: 16px; }
+.oc-which p a { font-weight: 700; white-space: nowrap; }
 .oc-which .btn { margin-top: auto; }
 .oc-alert { border-left: 4px solid var(--teal); background: var(--bg-soft); border-radius: 0 14px 14px 0; padding: 16px 20px; margin: 36px 0 0; }
 .oc-alert p { margin: 0; font-size: 15.5px; }
@@ -789,8 +804,35 @@ table.compare { border-collapse: collapse; width: 100%; font-size: 14px; min-wid
   .oc-plans, .oc-which { grid-template-columns: 1fr; }
   .oc-which { gap: 32px; }
 }
-/* Franja de la portada: una segunda opción, por debajo de la cita presencial */
-.online-band { padding: 56px 0 0; }
-.online-band .wrap { display: flex; align-items: center; justify-content: space-between; gap: 18px 40px; flex-wrap: wrap; }
-.online-band h2 { font-size: 23px; margin: 0 0 4px; }
-.online-band p { margin: 0; color: var(--muted); font-size: 16px; }
+/* Portada: la consulta online, explicada justo después de la reserva en persona */
+.online-band { padding: 64px 0 0; }
+.online-band .wrap { width: calc(100% - 48px); max-width: 1152px; padding: 0 0 0 48px; background: var(--bg-soft); border-radius: var(--r-card); display: grid; grid-template-columns: minmax(0, 1fr) 396px; gap: 48px; overflow: hidden; }
+.online-band .ob-text { padding: 44px 0; }
+.online-band h2 { margin: 0 0 8px; }
+.online-band p { margin: 0; font-size: 17px; }
+.online-band ol { list-style: none; counter-reset: ob; margin: 22px 0 0; padding: 0; display: grid; gap: 12px; }
+.online-band li { counter-increment: ob; display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 700; color: var(--head); }
+.online-band li::before { content: counter(ob); flex: none; width: 30px; height: 30px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 15px; }
+.online-band dl { display: flex; gap: 14px 40px; flex-wrap: wrap; margin: 26px 0; }
+.online-band dt { font-size: 15px; }
+.online-band dd { margin: 0; font-size: 28px; font-weight: 700; color: var(--head); line-height: 1.2; }
+.online-band .ob-shot { position: relative; display: block; min-height: 100%; }
+.online-band .ob-shot img { position: absolute; top: 44px; left: 0; width: 348px; height: auto; border-radius: 26px 26px 0 0; border: 6px solid #fff; border-bottom: 0; box-shadow: var(--shadow); }
+@media (max-width: 820px) {
+  .online-band { padding-top: 40px; }
+  .online-band .wrap { grid-template-columns: 1fr; padding: 0 24px; gap: 0; }
+  .online-band .ob-text { padding: 32px 0; }
+  .online-band .ob-shot { display: none; }
+  .online-band .btn { display: block; text-align: center; }
+}
+/* Dos caminos, a la vista nada más entrar */
+.hero-ways { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.hero-ways .btn { background: #fff; color: var(--head); border-color: #fff; display: inline-flex; align-items: center; justify-content: center; gap: 9px; }
+.hero-ways .btn:hover { color: var(--head); }
+.hero-ways .clear { background: rgba(9, 20, 26, 0.45); color: #fff; }
+.hero-ways .clear:hover { color: #fff; }
+.hero-ways svg { width: 18px; height: 18px; flex: none; }
+@media (max-width: 760px) {
+  .hero-ways { gap: 10px; }
+  .hero-ways .btn { flex: 1 1 auto; padding: 14px 14px; }
+}

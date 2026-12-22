@@ -144,7 +144,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // La consulta online se anota aparte y no cuenta como conversión: las campañas miden llamadas, WhatsApp y citas de Doctoralia.
     else if (h.indexOf("app.drjoelgambin.com/login") !== -1) track("AreaPacientes", { page: location.pathname });
     else if (h.indexOf("app.drjoelgambin.com/consulta-online") !== -1 && h.indexOf("privacidad") === -1) track("EmpezarConsultaOnline", { page: location.pathname });
-    else if (h === "/consulta-online/" || h === "/en/online-consultation/") track("ConsultaOnline", { page: location.pathname, via: a.classList.contains("nav-app") ? "menu" : "enlace" });
+    else if (h === "/consulta-online/" || h === "/en/online-consultation/") track("ConsultaOnline", { page: location.pathname, via: a.classList.contains("nav-app") ? "menu" : a.closest(".mobile-cta") ? "barra" : a.closest(".hero-ways") ? "portada" : "enlace" });
     else if (a.hasAttribute("hreflang") && a.closest(".lang-menu")) track("Idioma", { to: a.getAttribute("hreflang"), from: document.documentElement.lang });
   });
   var widgetTracked = false;
