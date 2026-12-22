@@ -141,7 +141,10 @@ document.addEventListener("DOMContentLoaded", function () {
     }
     else if (h.indexOf("search.google.com/local/writereview") !== -1) track("Opiniones", { page: location.pathname, sitio: "Google" });
     else if (h.indexOf("maps.google.com/maps?cid=") !== -1 && !a.classList.contains("map-load")) track("ComoLlegar", { page: location.pathname });
-    else if (h.indexOf("app.drjoelgambin.com") !== -1) track("AreaPacientes", { page: location.pathname });
+    // La consulta online se anota aparte y no cuenta como conversión: las campañas miden llamadas, WhatsApp y citas de Doctoralia.
+    else if (h.indexOf("app.drjoelgambin.com/login") !== -1) track("AreaPacientes", { page: location.pathname });
+    else if (h.indexOf("app.drjoelgambin.com/consulta-online") !== -1 && h.indexOf("privacidad") === -1) track("EmpezarConsultaOnline", { page: location.pathname });
+    else if (h === "/consulta-online/" || h === "/en/online-consultation/") track("ConsultaOnline", { page: location.pathname, via: a.classList.contains("nav-app") ? "menu" : "enlace" });
     else if (a.hasAttribute("hreflang") && a.closest(".lang-menu")) track("Idioma", { to: a.getAttribute("hreflang"), from: document.documentElement.lang });
   });
   var widgetTracked = false;

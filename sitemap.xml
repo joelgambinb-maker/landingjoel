@@ -51,6 +51,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://drjoelgambin.com/en/treatments/arthrosamid/"/>
   </url>
   <url>
+    <loc>https://drjoelgambin.com/consulta-online/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drjoelgambin.com/en/online-consultation/"/>
+  </url>
+  <url>
     <loc>https://drjoelgambin.com/contacto/</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://drjoelgambin.com/en/contact/"/>
@@ -104,6 +109,11 @@
     <loc>https://drjoelgambin.com/en/treatments/arthrosamid/</loc>
     <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://drjoelgambin.com/tratamientos/arthrosamid/"/>
+  </url>
+  <url>
+    <loc>https://drjoelgambin.com/en/online-consultation/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://drjoelgambin.com/consulta-online/"/>
   </url>
   <url>
     <loc>https://drjoelgambin.com/en/contact/</loc>

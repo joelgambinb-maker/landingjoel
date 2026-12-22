@@ -90,7 +90,8 @@ li { margin: 6px 0; }
 .nav .nav-app svg { width: 15px; height: 15px; display: block; }
 .nav .nav-app:hover { color: var(--teal); border-color: var(--sky); }
 .nav-toggle { display: none; background: none; border: 1.5px solid var(--line); border-radius: 999px; padding: 8px 16px; font-size: 14px; font-weight: 700; cursor: pointer; color: var(--head); font-family: inherit; }
-@media (max-width: 880px) {
+@media (max-width: 1040px) {
+  .site-header .bar { padding-left: 20px; padding-right: 20px; }
   .nav-toggle { display: block; }
   .nav {
     display: none;
@@ -643,7 +644,7 @@ table.compare { border-collapse: collapse; width: 100%; font-size: 14px; min-wid
 .nav .lang-menu a.on { background: var(--bg-soft); color: var(--head); }
 .nav .lang-menu a.on::after { content: "✓"; margin-left: auto; color: var(--teal); font-size: 12px; }
 .nav .lang-menu a img { width: 21px; height: 15px; border-radius: 3px; display: block; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06); }
-@media (max-width: 880px) {
+@media (max-width: 1040px) {
   .nav .lang-menu { margin-top: 14px; }
   .nav .lang-menu ul { position: static; width: auto; box-shadow: none; margin-top: 10px; }
 }
@@ -750,3 +751,46 @@ table.compare { border-collapse: collapse; width: 100%; font-size: 14px; min-wid
   .bars .row { grid-template-columns: 86px 1fr; gap: 10px; font-size: 13.5px; }
   .fig-pair { grid-template-columns: 1fr; }
 }
+
+/* Consulta online */
+.page-hero .oc-hero { aspect-ratio: 4 / 3; max-height: 400px; object-position: 50% 30%; }
+.oc-sec > .wrap { max-width: 1000px; }
+.oc-shots { list-style: none; margin: 30px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 34px; }
+.oc-shots li { margin: 0; }
+.oc-shots h3 { display: flex; align-items: center; gap: 11px; font-size: 19px; margin: 20px 0 6px; }
+.oc-shots p { margin: 0; color: var(--muted); font-size: 15.5px; }
+.oc-num { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--bg-soft); color: var(--head); font-size: 15px; font-weight: 700; display: grid; place-items: center; }
+.oc-phone { border: 7px solid var(--head); border-bottom: 0; border-radius: 34px 34px 0 0; overflow: hidden; background: #fff; }
+.oc-phone img { display: block; width: 100%; height: auto; aspect-ratio: 780 / 1050; }
+.oc-nopruebas { display: grid; grid-template-columns: 64px 1fr; gap: 24px; align-items: start; background: var(--panel); color: #fff; border-radius: var(--r-card); padding: 32px 36px; margin-top: 52px; }
+.oc-nopruebas svg { width: 64px; height: 64px; color: var(--sky); }
+.oc-nopruebas h2 { color: #fff; font-size: 24px; margin: 0 0 8px; }
+.oc-nopruebas p { margin: 0; max-width: 62ch; font-size: 16.5px; }
+.oc-nopruebas .oc-small { color: var(--on-panel); font-size: 14.5px; margin-top: 10px; }
+.oc-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 26px; }
+.oc-plans .graft-card { padding: 28px 28px 24px; }
+.oc-plans .graft-card h3 { margin: 0; font-size: 19px; }
+.oc-plans .g-pros { font-size: 15.5px; }
+.oc-price { font-size: 42px; font-weight: 700; color: var(--head); line-height: 1.1; margin: 6px 0 14px; }
+.oc-note { color: var(--muted); font-size: 15.5px; max-width: 66ch; margin: 22px 0 24px; }
+.oc-which { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 52px; margin-top: 24px; }
+.oc-which > div { border-top: 3px solid var(--head); padding-top: 18px; display: flex; flex-direction: column; align-items: flex-start; }
+.oc-which h3 { font-size: 20px; margin: 0 0 6px; }
+.oc-which p { margin: 0 0 20px; font-size: 16px; }
+.oc-which .btn { margin-top: auto; }
+.oc-alert { border-left: 4px solid var(--teal); background: var(--bg-soft); border-radius: 0 14px 14px 0; padding: 16px 20px; margin: 36px 0 0; }
+.oc-alert p { margin: 0; font-size: 15.5px; }
+.oc-faqh { margin-top: 56px; }
+@media (max-width: 760px) {
+  .oc-shots { grid-template-columns: 1fr; gap: 40px; }
+  .oc-phone { max-width: 270px; margin: 0 auto; }
+  .oc-nopruebas { grid-template-columns: 1fr; gap: 14px; padding: 26px 24px; }
+  .oc-nopruebas svg { width: 48px; height: 48px; }
+  .oc-plans, .oc-which { grid-template-columns: 1fr; }
+  .oc-which { gap: 32px; }
+}
+/* Franja de la portada: una segunda opción, por debajo de la cita presencial */
+.online-band { padding: 56px 0 0; }
+.online-band .wrap { display: flex; align-items: center; justify-content: space-between; gap: 18px 40px; flex-wrap: wrap; }
+.online-band h2 { font-size: 23px; margin: 0 0 4px; }
+.online-band p { margin: 0; color: var(--muted); font-size: 16px; }
