@@ -470,10 +470,11 @@ a.card:hover h3, a.card:hover .more { color: var(--teal); }
 }
 .mobile-cta .ico { flex: 0 0 46px; padding: 0; }
 .mobile-cta .ico svg { width: 23px; height: 23px; }
-.mobile-cta .online { border: 1.5px solid var(--head); color: var(--head); }
+.mobile-cta .online { background: var(--btn); color: #fff; }
 .mobile-cta .call { border: 1.5px solid var(--head); color: var(--head); }
 .mobile-cta .wa { background: var(--wa); color: #fff; }
-.mobile-cta .book { background: var(--btn); color: #fff; }
+.mobile-cta .book { border: 1.5px solid var(--head); color: var(--head); }
+.mobile-cta .book:last-child { background: var(--btn); color: #fff; border: 0; }
 @media (max-width: 760px) {
   .mobile-cta { display: flex; }
   body { padding-bottom: 68px; }
