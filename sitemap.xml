@@ -22,12 +22,12 @@
   </url>
   <url>
     <loc>https://drjoelgambin.com/tratamientos/ligamento-cruzado-anterior/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://drjoelgambin.com/en/treatments/acl-surgery/"/>
   </url>
   <url>
     <loc>https://drjoelgambin.com/tratamientos/artroscopia-rodilla/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://drjoelgambin.com/en/treatments/knee-arthroscopy/"/>
   </url>
   <url>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://drjoelgambin.com/tratamientos/protesis-rodilla/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://drjoelgambin.com/en/treatments/knee-replacement/"/>
   </url>
   <url>
@@ -52,8 +52,13 @@
   </url>
   <url>
     <loc>https://drjoelgambin.com/consulta-online/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://drjoelgambin.com/en/online-consultation/"/>
+  </url>
+  <url>
+    <loc>https://drjoelgambin.com/segunda-opinion-traumatologia/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drjoelgambin.com/en/orthopaedic-second-opinion/"/>
   </url>
   <url>
     <loc>https://drjoelgambin.com/contacto/</loc>
@@ -82,12 +87,12 @@
   </url>
   <url>
     <loc>https://drjoelgambin.com/en/treatments/acl-surgery/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://drjoelgambin.com/tratamientos/ligamento-cruzado-anterior/"/>
   </url>
   <url>
     <loc>https://drjoelgambin.com/en/treatments/knee-arthroscopy/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://drjoelgambin.com/tratamientos/artroscopia-rodilla/"/>
   </url>
   <url>
@@ -102,7 +107,7 @@
   </url>
   <url>
     <loc>https://drjoelgambin.com/en/treatments/knee-replacement/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://drjoelgambin.com/tratamientos/protesis-rodilla/"/>
   </url>
   <url>
@@ -112,8 +117,13 @@
   </url>
   <url>
     <loc>https://drjoelgambin.com/en/online-consultation/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://drjoelgambin.com/consulta-online/"/>
+  </url>
+  <url>
+    <loc>https://drjoelgambin.com/en/orthopaedic-second-opinion/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://drjoelgambin.com/segunda-opinion-traumatologia/"/>
   </url>
   <url>
     <loc>https://drjoelgambin.com/en/international-patients/</loc>
